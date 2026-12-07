@@ -6,7 +6,7 @@ subtitle: Robotics & Machine Learning Engineer · Perception · Computer Vision 
 
 profile:
   align: right
-  image: prof_pic.png
+  image: profile_pic_a.png
   image_circular: false # crops the image to make it circular
   
 selected_papers: false # includes a list of papers marked as "selected={true}"

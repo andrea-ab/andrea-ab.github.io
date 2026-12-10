@@ -23,7 +23,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I'm an engineer working at the intersection of robotics and machine learning. My background combines a B.Sc. in Mechatronics, where I learned to build systems that sense and act in the physical world, with an M.Sc. in Computer Science from Tecnológico de Monterrey, where I focused on implmenting DL-based strategies on autonomous navigation for aerial robotics.
+I'm an engineer working at the intersection of robotics and machine learning. My background combines a B.Sc. in Mechatronics, where I learned to build systems that sense and act in the physical world, with an M.Sc. in Computer Science from Tecnológico de Monterrey, where I focused on implementing DL-based strategies on autonomous navigation for aerial robotics.
 
 Most recently, I built computer vision systems in production at an AgTech company, turning drone and phone imagery into plant-level measurements. That work taught me to take models from research to reliable, real-world deployment: measuring before optimizing, validating honestly, and shipping safely.
 

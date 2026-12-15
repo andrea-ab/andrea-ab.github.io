@@ -23,8 +23,8 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I'm an engineer working at the intersection of robotics and machine learning. My background combines a B.Sc. in Mechatronics, where I learned to build systems that sense and act in the physical world, with an M.Sc. in Computer Science from Tecnológico de Monterrey, where I focused on implementing DL-based strategies on autonomous navigation for aerial robotics.
+I'm a robotics and machine learning engineer who builds perception systems for the physical world. My background combines a B.Sc. in Mechatronics, where I learned to build systems that sense and act in the physical world, with an M.Sc. in Computer Science from Tecnológico de Monterrey, where I applied deep learning and computer vision strategies on autonomous navigation for aerial robotics.
 
-Most recently, I built computer vision systems in production at an AgTech company, turning drone and phone imagery into plant-level measurements. That work taught me to take models from research to reliable, real-world deployment: measuring before optimizing, validating honestly, and shipping safely.
+Most recently, I built computer vision systems in production at an AgTech company, turning drone and phone imagery into plant-level and harvest estimates. I scaled a crop-weight estimation pipeline on GPUs, ran segmentation experiments, and designed field-sampling strategies for harvest planning. That work taught me to take models from research to reliable deployment: measure first, validate, and ship safely.
 
-I'm especially interested in robot perception and autonomy, including SLAM, vision-language models and autonomous navigation, and I work mainly in Python, PyTorch, C++ and ROS. I'm open to roles in robotics, perception and computer vision.
+I'm especially interested in perception and autonomy (SLAM, vision-language models and navigation) and in computer vision for agriculture and biological systems. I work mainly in Python, PyTorch and ROS, and I'm open to roles in agricultural technology, robotics perception and computer vision.

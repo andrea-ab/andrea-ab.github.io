@@ -1,6 +1,7 @@
-github_users:
-  - andrea-ab
-  - andrea-abascal
+# GitHub stats cards hidden for now; uncomment to show them again
+# github_users:
+#   - andrea-ab
+#   - andrea-abascal
 
 repo_description_lines_max: 2
 

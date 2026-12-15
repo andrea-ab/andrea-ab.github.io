@@ -1,14 +1,15 @@
 github_users:
-  - torvalds
-  - alshedivat
+  - andrea-ab
+  - andrea-abascal
 
 repo_description_lines_max: 2
 
 github_repos:
-  - alshedivat/al-folio
-  - jekyll/jekyll
-  - twbs/bootstrap
-  - jquery/jquery
-  - FortAwesome/Font-Awesome
-  - mathjax/MathJax
-  - jpswalsh/academicons
+  # andrea-ab
+  - andrea-ab/visual-odometry-kitti # work in progress
+  # andrea-abascal
+  - andrea-abascal/Monocular-Obstacle-Avoidance
+  - andrea-abascal/stereo_vision_AIX
+  - andrea-abascal/Computer-Vision
+  - andrea-abascal/optimization-techniques
+  - andrea-abascal/Evolutionary-Computation

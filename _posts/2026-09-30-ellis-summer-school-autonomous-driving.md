@@ -1,13 +1,22 @@
 ---
 layout: post
 title: Presenting my poster at the ELLIS Summer School on Autonomous Driving
-date: 2026-12-15
+date: 2026-09-30
 description: Four days in Barcelona on autonomous driving and perception, and what I took away from them.
 tags: [autonomous-driving, perception, events]
 categories: [events]
 ---
 
 In September 2026 I attended the [ELLIS Summer School on Autonomous Driving](https://pages.cvc.uab.es/ssadriving/) in Barcelona, where I also presented a poster on my work: **Autonomous Visual Servoing for Monocular Depth-Based Obstacle Avoidance**. The school is part of the ELLIS PhD Program. It was organised by the Computer Vision Center (CVC), Valeo and ELLIS Unit Barcelona, and hosted at UAB Casa Convalescència.
+
+<div class="row mt-3">
+  <div class="col-sm mt-3 mt-md-0">
+    {% include figure.liquid loading="eager" path="assets/img/ssad_group_photo.jpg" class="img-fluid rounded z-depth-1" alt="Group photo of the ELLIS Summer School on Autonomous Driving 2026 participants" %}
+  </div>
+</div>
+<div class="caption">
+  Participants of the ELLIS Summer School on Autonomous Driving 2026 in Barcelona.
+</div>
 
 ## Autonomous driving and perception
 
@@ -20,7 +29,6 @@ Coming from aerial robotics, where my work focused on monocular depth and obstac
 My poster showed a visual-servoing approach to obstacle avoidance that uses depth estimated from a single camera. Presenting it to people who work on perception every day was one of the most valuable parts of the school. Their questions and feedback gave me new ideas for where to take the work next.
 
 - [Poster (PDF)](https://drive.google.com/file/d/1PxibRdiI2F7QD9g9Up1B4A_BnkHQYZ_Y/view)
-- [Code](https://github.com/andrea-abascal/Monocular-Obstacle-Avoidance)
 - [Certificate of attendance](https://drive.google.com/file/d/10UZGmY_Cu0SczIOVYKqeu-J32CpD5X-e/view)
 
 ## An international experience

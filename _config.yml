@@ -136,7 +136,7 @@ bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 # Blog
 # -----------------------------------------------------------------------------
 
-blog_name: Andrea Abascal # blog_name will be displayed in your blog page
+blog_name: "" # blog_name will be displayed in your blog page (left empty: only the description shows)
 blog_description: Notes on robotics, perception and computer vision
 permalink: /blog/:year/:title/
 lsi: false # produce an index for related posts
